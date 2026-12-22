@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Snellman's Perron-root problem for Kozlov transfers with positive gaps"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-21"
+version: "2"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/snellman-positive-gap-kozlov-perron-ratio?version=2"
+license: "CC-BY-4.0"

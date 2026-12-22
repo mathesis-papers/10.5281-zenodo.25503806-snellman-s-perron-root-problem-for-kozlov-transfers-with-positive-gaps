@@ -1,0 +1,115 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:snellman-positive-gap-kozlov-perron-ratio:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "ab04478fab0c4b57a8c1962571964c375848dfb0",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ab04478fab0c4b57a8c1962571964c375848dfb0/D5/S3/Combinatorics/Kozlov/PositiveGapPerronRatio.lean#L306"
+      },
+      "lineage": "collected:snellman-positive-gap-kozlov-perron-ratio:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "snellman-positive-gap-kozlov-perron-ratio",
+      "scope": "in_scope",
+      "statement": "Let $n\\ge4$ be an integer. For the proper vectors $S_n$ and the lattice\nvectors $\\mathcal L_n$ on $[n]$, put $M=|\\mathcal L_n|$ and $h=n+1$.\nFor every list $D$ of $h$ positive integer gaps, the corresponding\ntransfer products satisfy, entrywise,\n\\[\n 0<P_{S_n}(D)\\le (1-M^{-h})P_{\\mathcal L_n}(D)<P_{\\mathcal L_n}(D).\n\\]\nFor every length $1\\le m<h$, the products for $m$ unit gaps agree at\nentry $(n,1)$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Snellman's Perron-root problem for Kozlov transfers with positive gaps",
+      "toolchain": null,
+      "version": 2,
+      "work": "snellman-positive-gap-kozlov-perron-ratio"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:snellman-positive-gap-kozlov-perron-ratio:2:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "ab04478fab0c4b57a8c1962571964c375848dfb0",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ab04478fab0c4b57a8c1962571964c375848dfb0/D5/S3/Combinatorics/Kozlov/PositiveGapPerronRatio.lean#L306"
+      },
+      "lineage": "collected:snellman-positive-gap-kozlov-perron-ratio:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "snellman-positive-gap-kozlov-perron-ratio",
+      "scope": "in_scope",
+      "statement": "For integers $n\\ge4$ and $\\delta\\ge1$, the proper and lattice transfers\non $[n]$ at gap $\\delta$ satisfy\n\\[\n 0<\\frac{\\rho(T_{S_n}(\\delta))}{\\rho(T_{\\mathcal L_n}(\\delta))}\n \\le \\bigl(1-|\\mathcal L_n|^{-(n+1)}\\bigr)^{1/(n+1)}<1.\n\\]\nThe ratio is unchanged for Snellman's full proper transfer.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Snellman's Perron-root problem for Kozlov transfers with positive gaps",
+      "toolchain": null,
+      "version": 2,
+      "work": "snellman-positive-gap-kozlov-perron-ratio"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:snellman-positive-gap-kozlov-perron-ratio:2:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "ab04478fab0c4b57a8c1962571964c375848dfb0",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ab04478fab0c4b57a8c1962571964c375848dfb0/D5/S3/Combinatorics/Kozlov/PositiveGapPerronRatio.lean#L306"
+      },
+      "lineage": "collected:snellman-positive-gap-kozlov-perron-ratio:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "snellman-positive-gap-kozlov-perron-ratio",
+      "scope": "in_scope",
+      "statement": "For integers $n\\ge4$, $r\\ge1$ and any list $D$ of $r-1$ positive integer\ngaps, the fill rate $F_n(D)$ of the shifted Kozlov sum, with\n$\\mathcal L_n$ the lattice points of the single simplex, satisfies\n\\[\n 0<F_n(D)\\le\n (1-|\\mathcal L_n|^{-(n+1)})^{\\lfloor(r-1)/(n+1)\\rfloor}.\n\\]\nFor constant gap $\\delta$, the proper and lattice transfer radii give\n\\[\n F_n(D)\\sim C_{n,\\delta}\n \\left(\\frac{\\rho(T_{S_n}(\\delta))}{\\rho(T_{\\mathcal L_n}(\\delta))}\\right)^{r-1}\n \\qquad(r\\to\\infty)\n\\]\nfor some $C_{n,\\delta}>0$ depending only on $n$ and $\\delta$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Snellman's Perron-root problem for Kozlov transfers with positive gaps",
+      "toolchain": null,
+      "version": 2,
+      "work": "snellman-positive-gap-kozlov-perron-ratio"
+    }
+  ]
+}

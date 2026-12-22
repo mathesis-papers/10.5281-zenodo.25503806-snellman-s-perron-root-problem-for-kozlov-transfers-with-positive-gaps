@@ -1,0 +1,23 @@
+{
+  "id": "snellman-positive-gap-kozlov-perron-ratio",
+  "revision": 2,
+  "problem_ids": [
+    "snellman-positive-gap-kozlov-perron-ratio"
+  ],
+  "topic": "Snellman's positive-gap Kozlov Perron-root ratio question",
+  "title": "Snellman's Perron-root problem for Kozlov transfers with positive gaps",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "We prove Snellman's Perron-root inequality (arXiv:2611.26110v1, §10, item 2, p. 52) by counting paths through a lattice point with one triple and only two pairs. On n ≥ 4 vertices the proper Perron root is strictly smaller than the lattice Perron root for every positive integer gap. Even when the gaps vary, every product of n + 1 proper transfers is strictly smaller in every entry than its lattice counterpart. This length is best possible and gives uniform geometric decay of the fill rate.",
+  "summary": "Snellman's proper and lattice transfer formulas yield a sharp product comparison for arbitrary positive gaps. The Lean declaration positive_gap_perron_root_ratio proves the strict spectral inequality. The product theorem, explicit ratio bound and fill estimates have written proofs. Exact finite checks cover n = 4 and 5.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/ab04478fab0c4b57a8c1962571964c375848dfb0/D5/S3/Combinatorics/Kozlov/PositiveGapPerronRatio.lean#L306"
+}

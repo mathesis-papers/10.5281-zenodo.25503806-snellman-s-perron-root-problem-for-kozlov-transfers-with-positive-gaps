@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 63247,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "a1389df6544bbdd39dfe19038c04c8c5d7fe21a1be0e9faef05a5ee55bcad3e5",
+      "sha256": "a1389df6544bbdd39dfe19038c04c8c5d7fe21a1be0e9faef05a5ee55bcad3e5"
+    },
+    "source": {
+      "bytes": 8620,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "25bf536ddafcbcca8d719538ab0e6c8ab0d34229e9faa5498e973d20b37d73c2",
+      "sha256": "25bf536ddafcbcca8d719538ab0e6c8ab0d34229e9faa5498e973d20b37d73c2"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We prove Snellman's Perron-root inequality (arXiv:2611.26110v1, §10, item 2, p. 52) by counting paths through a lattice point with one triple and only two pairs. On n ≥ 4 vertices the proper Perron root is strictly smaller than the lattice Perron root for every positive integer gap. Even when the gaps vary, every product of n + 1 proper transfers is strictly smaller in every entry than its lattice counterpart. This length is best possible and gives uniform geometric decay of the fill rate.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "ab04478fab0c4b57a8c1962571964c375848dfb0",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/ab04478fab0c4b57a8c1962571964c375848dfb0/D5/S3/Combinatorics/Kozlov/PositiveGapPerronRatio.lean#L306"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 63247,
+      "sha256": "a1389df6544bbdd39dfe19038c04c8c5d7fe21a1be0e9faef05a5ee55bcad3e5",
+      "url": "/api/v1/collected-papers/snellman-positive-gap-kozlov-perron-ratio/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-21T20:23:23.447714333Z",
+    "record": "snellman-positive-gap-kozlov-perron-ratio",
+    "repository_name": "10.5281-zenodo.25503806-snellman-s-perron-root-problem-for-kozlov-transfers-with-positive-gaps",
+    "source": {
+      "bytes": 8620,
+      "sha256": "25bf536ddafcbcca8d719538ab0e6c8ab0d34229e9faa5498e973d20b37d73c2",
+      "url": "/api/v1/collected-papers/snellman-positive-gap-kozlov-perron-ratio/files/source?version=2"
+    },
+    "title": "Snellman's Perron-root problem for Kozlov transfers with positive gaps",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-21T20:23:23.447714333Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "snellman-positive-gap-kozlov-perron-ratio"
+  }
+}

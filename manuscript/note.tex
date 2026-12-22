@@ -1,0 +1,217 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Snellman's Perron-root problem for Kozlov transfers with positive gaps},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Sharp comparison of transfer products; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Snellman's Perron-root problem for\\Kozlov transfers with positive gaps}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\\small ChronoAI Pte Ltd, Singapore}
+\date{20 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We prove Snellman's Perron-root inequality (arXiv:2611.26110v1,
+\S10, item~2, p.~52) by counting paths through
+a lattice point with one triple and only two pairs.
+On $n\ge4$ vertices the proper Perron root is strictly smaller than the
+lattice Perron root for every positive integer gap.
+Even when the gaps vary, every product of $n+1$ proper transfers is strictly
+smaller in every entry than its lattice counterpart.
+This length is best possible and gives uniform geometric decay of the fill rate.
+\end{abstract}
+
+\section{The fill-rate problem}
+In \emph{Open problems}, Snellman \cite[\S10, item~2, p.~52]{III} asks us to
+\lq\lq prove that the Perron-root ratio of Observation~22 is below~$1$ for
+$n\ge4$ and every gap $\delta\ge1$.\rq\rq\ The ratio compares the growth of
+two counts as the number of summands increases. Snellman gives the product
+case $\delta\ge n-1$ in \cite[Proposition~20 and \S4.3, case~1]{III}
+and numerical evidence for smaller gaps in Observation~22 (p.~22).
+We prove the inequality throughout the remaining range by comparing
+the two counts at the same gap. The comparison also works for varying
+gaps, where there is no single matrix to iterate.
+
+Write $[n]=\{1,\ldots,n\}$ and $c_k=\binom nk$ for $0\le k\le n$.
+Let $S_n$ consist of the distinct vectors $f=(f_0,\ldots,f_n)$ of
+downward-closed families of subsets of $[n]$ containing all singletons,
+where $f_k$ counts sets of size $k$. Thus $f_0=1$ and $f_1=n$.
+Let $\mathcal L_n=\operatorname{conv}(S_n)\cap\mathbb Z^{n+1}$ be
+the lattice points of the Kozlov simplex. Write $t(f)$ for the largest
+$k$ with $f_k>0$ and $i(f)$ for the least $k$ with $f_k<c_k$, taking
+$i(f)=n+1$ for the full simplex.
+
+For $X=S_n$ or $\mathcal L_n$, define a row $u_X$ and a matrix $T_X(d)$
+on $[n]$ for integer gaps $d\ge1$ by
+\[
+ u_X(b)=\#\{f\in X:t(f)=b\},\qquad
+ T_X(d)_{ab}=\#\{f\in X:t(f)=b,\ a<i(f)+d\}.
+\]
+These are Snellman's transfers \cite[Definition~28, p.~23, and Theorem~41,
+p.~31]{II}, \cite[Eq.~(42), p.~29]{III}. In the full proper transfer the
+extra states $-1,0$ have zero columns and zero initial counts, since
+$t(f)\ge1$. Deleting them preserves the counts and, by block
+triangularity, all nonzero eigenvalues \cite[p.~33]{II}.
+
+\section{A sharp comparison of products}
+For a list $D=(d_1,\ldots,d_m)$ put $P_X(D)=T_X(d_1)\cdots T_X(d_m)$,
+with the empty product equal to the identity. Its $(a,b)$ entry counts
+paths from $a$ to $b$, each step labelled by a vector counted by that
+step's matrix entry. Distinct labels give distinct paths.
+
+\begin{theorem}\label{prod}
+Let $n\ge4$ be an integer. For the proper vectors $S_n$ and the lattice
+vectors $\mathcal L_n$ on $[n]$, put $M=|\mathcal L_n|$ and $h=n+1$.
+For every list $D$ of $h$ positive integer gaps, the corresponding
+transfer products satisfy, entrywise,
+\[
+ 0<P_{S_n}(D)\le (1-M^{-h})P_{\mathcal L_n}(D)<P_{\mathcal L_n}(D).
+\]
+For every length $1\le m<h$, the products for $m$ unit gaps agree at
+entry $(n,1)$.
+\end{theorem}
+
+\begin{proof}
+For $1\le b\le n$ the full skeleton $s_b=(c_0,\ldots,c_b,0,\ldots,0)$
+has $i(s_b)=b+1$. It permits a step from any $a\le b+1$ to $b$ at
+every positive gap \cite[Lemma~44, p.~32]{II}. Thus one can rise by
+any amount, stay put or descend one level. In particular all entries of
+the proper product of length $h$ are positive.
+
+Snellman's four-vertex example \cite[Example~3, p.~8, and Example~12,
+pp.~13--14]{III} extends to the label
+\[
+ f_*=(1,n,2,1,0,\ldots,0)
+     =(1-p)s_1+(p-q)s_2+q s_3,\qquad p=2/c_2,\quad q=1/c_3 .
+\]
+Indeed $0<q\le p\le1$ since $c_3/c_2=(n-2)/3\ge2/3$ and $c_2\ge6$.
+This lattice point cannot be a face vector, since a triple forces three
+pairs. Compare also Snellman's construction with $j=3$
+\cite[Lemma~30(1), p.~28]{III}. The discrepancy in counts through size
+three already appears in Kupreyeva's formulas \cite[\S4.1, pp.~16--18]{K}.
+
+Since $i(f_*)=2$ and $t(f_*)=3$, the lattice transfer permits a step
+$2\to3$ labelled by $f_*$ at every positive gap. From any start, reach
+$2$ in exactly $n-2$ skeleton steps, padding with loops. Take this extra
+step and then reach any prescribed endpoint from $3$ in two skeleton
+steps. This uses $n+1$ steps and supplies a missing path for every pair
+of endpoints. Every proper path is a lattice path. Each lattice count
+is at most $M^h$, since the labels determine the successive states.
+Subtracting at least one thus removes at least the fraction $M^{-h}$.
+
+For sharpness take all gaps equal to one. Any step $a\to b$ satisfies
+$a\le i(f)\le b+1$. A label outside $S_n$ must have $i(f)<b$.
+Indeed, if $i(f)\ge b$, all lower levels are full, so any $f_b$ sets
+of size $b$ complete a family with vector $f$. Thus a missing path
+must rise at least once, and each descent has size at most one.
+Going from $n$ to $1$ then takes at least $n$ descents and one rise.
+\end{proof}
+
+\section{Perron roots and fill rates}
+Write $\rho(A)$ for the maximum modulus of the complex eigenvalues of
+a square matrix $A$. Snellman compares a transfer with its saturated
+value \cite[Proposition~51, pp.~36--37]{II}. We can now compare the
+two transfers at a common gap.
+
+\begin{corollary}\label{roots}
+For integers $n\ge4$ and $\delta\ge1$, the proper and lattice transfers
+on $[n]$ at gap $\delta$ satisfy
+\[
+ 0<\frac{\rho(T_{S_n}(\delta))}{\rho(T_{\mathcal L_n}(\delta))}
+ \le \bigl(1-|\mathcal L_n|^{-(n+1)}\bigr)^{1/(n+1)}<1.
+\]
+The ratio is unchanged for Snellman's full proper transfer.
+\end{corollary}
+\begin{proof}
+Both matrices have positive diagonal and connect consecutive states
+in both directions by the skeleton steps. Perron--Frobenius gives
+positive roots and positive eigenvectors. Apply Theorem~\ref{prod} with
+constant gap between a left lattice Perron vector and a right proper
+Perron vector. Cancelling their positive scalar product and taking the
+$(n+1)$st root proves the bound.
+\end{proof}
+
+\newpage
+\subsection*{Geometric decay for varying gaps}
+For shifts starting at zero with successive gaps $D=(d_1,\ldots,d_{r-1})$,
+let $F_n(D)$ denote the proportion of lattice points in the sum of the
+$r$ shifted Kozlov simplices that are sums of shifted proper vectors.
+A shift by $s$ places coordinate $k$ at $k+s$, with zeros elsewhere.
+By \cite[Theorem~41, Eq.~(72)]{II} and \cite[Corollary~33, p.~29]{III},
+with $\mathbf1$ the column of ones,
+\[
+ F_n(D)=\frac{u_{S_n}P_{S_n}(D)\mathbf1}
+             {u_{\mathcal L_n}P_{\mathcal L_n}(D)\mathbf1}.
+\]
+
+\begin{corollary}\label{fill}
+For integers $n\ge4$, $r\ge1$ and any list $D$ of $r-1$ positive integer
+gaps, the fill rate $F_n(D)$ of the shifted Kozlov sum, with
+$\mathcal L_n$ the lattice points of the single simplex, satisfies
+\[
+ 0<F_n(D)\le
+ (1-|\mathcal L_n|^{-(n+1)})^{\lfloor(r-1)/(n+1)\rfloor}.
+\]
+For constant gap $\delta$, the proper and lattice transfer radii give
+\[
+ F_n(D)\sim C_{n,\delta}
+ \left(\frac{\rho(T_{S_n}(\delta))}{\rho(T_{\mathcal L_n}(\delta))}\right)^{r-1}
+ \qquad(r\to\infty)
+\]
+for some $C_{n,\delta}>0$ depending only on $n$ and $\delta$.
+\end{corollary}
+\begin{proof}
+Group the factors into consecutive blocks of length $n+1$ and a remainder.
+Use Theorem~\ref{prod} on each block and inclusion on the remaining factors
+and initial rows. Nonnegative multiplication preserves the inequalities,
+and skeleton paths give positivity. For constant gap both matrices are
+primitive by Theorem~\ref{prod}. Their powers divided by the corresponding
+powers of the Perron root converge to positive rank-one matrices by
+Perron--Frobenius, as in \cite[Proposition~47, pp.~33--34]{II}.
+Multiplication by the positive initial rows and $\mathbf1$ gives two
+positive limiting constants. Their quotient gives $C_{n,\delta}$.
+\end{proof}
+
+\paragraph{Scope.}
+This proves the positive-gap decay in Observation~22. Its rank-two
+minimum, the rank-one limit as $n$ grows and the equal-shift question
+are separate from this comparison.
+The Lean declaration
+\href{https://github.com/the-omega-institute/trureturing/blob/ab04478fab0c4b57a8c1962571964c375848dfb0/D5/S3/Combinatorics/Kozlov/PositiveGapPerronRatio.lean\#L306}{\texttt{positive\_gap\_perron\_root\_ratio}}
+in \texttt{PositiveGapPerronRatio.lean} proves positivity and strict ordering
+of the full proper and lattice spectral radii and the ratio bound below one.
+The quantitative bound, sharp length and fill estimates have written proofs
+above. Exact finite checks for $n=4,5$ cover all positive gaps in the
+spectral comparison and all gap lists of length $n+1$ in Theorem~\ref{prod}.
+
+\begin{thebibliography}{9}
+\bibitem{K} A. Kupreyeva, \emph{Simplices of $f$-vectors}.
+Linköping University, 2019.
+\href{https://liu.diva-portal.org/smash/get/diva2:1345061/FULLTEXT01.pdf}{LiTH-MAT-EX--2019/05--SE}.
+\bibitem{II} J. Snellman, \emph{Hilbert functions over the exterior algebra and
+$f$-vectors in higher rank II: Generalizing Linusson's count to sumsets of
+$f$-vectors}, 2026. \href{https://arxiv.org/abs/2610.14985v1}{arXiv:2610.14985v1}.
+\bibitem{III} J. Snellman, \emph{Hilbert functions over the exterior algebra and
+$f$-vectors in higher rank III: Lattice points of the Kozlov polytope},
+2026. \href{https://arxiv.org/abs/2611.26110v1}{arXiv:2611.26110v1}.
+\end{thebibliography}
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+\href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0).}
+\end{document}
+
